@@ -4,7 +4,9 @@ Voor deze opdracht heb ik de homepage van [GameShop Twente](https://gameshop-twe
 
 ## 1. Lighthouse Accessibility-test
 
-Ik heb met Lighthouse een toegankelijkheidstest gedaan. De desktopversie heeft een score van **94** en de mobiele versie een score van **93**. Dit zijn goede scores, maar dat betekent nog niet dat iedereen de website goed kan gebruiken. Daarvoor moet ik ook handmatig testen.
+Ik heb met Lighthouse een toegankelijkheidstest gedaan. De desktopversie heeft een score van **94** en de mobiele versie een score van **93**. Dit zijn goede scores, maar ze geven nog geen volledig beeld van de toegankelijkheid van de website. Daarvoor zijn ook handmatige tests nodig. Deze werk ik uit bij punt 2.
+
+Hieronder staan de resultaten van de Lighthouse-test.
 
 [Bekijk het Lighthouse-rapport](https://pagespeed.web.dev/analysis/https-gameshop-twente-nl/zjflnlrd9h?form_factor=desktop&hl=nl).
 
